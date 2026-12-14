@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "is_synthetic": true,
+  "models": {
+    "pretrained_baseline": {
+      "num_samples": 2,
+      "answer_accuracy": 0.0,
+      "cross_image_accuracy": 0.0,
+      "unanswerable_accuracy": null,
+      "supporting_image_precision": 0.5714,
+      "supporting_image_recall": 1.0,
+      "supporting_image_f1": 0.7273,
+      "object_assoc_precision": null,
+      "object_assoc_recall": null,
+      "object_assoc_f1": null,
+      "mean_latency_sec": 0.0266,
+      "max_peak_memory_mb": 0.0,
+      "distractor_curve": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0
+      },
+      "image_count_latency_curve": {
+        "2": 0.0003,
+        "3": 0.0003,
+        "4": 0.0003,
+        "6": 0.0004
+      },
+      "image_count_accuracy_curve": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "6": 0.0
+      }
+    },
+    "lora_baseline": {
+      "num_samples": 2,
+      "answer_accuracy": 0.0,
+      "cross_image_accuracy": 0.0,
+      "unanswerable_accuracy": null,
+      "supporting_image_precision": 0.5714,
+      "supporting_image_recall": 1.0,
+      "supporting_image_f1": 0.7273,
+      "object_assoc_precision": null,
+      "object_assoc_recall": null,
+      "object_assoc_f1": null,
+      "mean_latency_sec": 0.0003,
+      "max_peak_memory_mb": 0.0,
+      "distractor_curve": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0
+      },
+      "image_count_latency_curve": {
+        "2": 0.0002,
+        "3": 0.0002,
+        "4": 0.0002,
+        "6": 0.0002
+      },
+      "image_count_accuracy_curve": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "6": 0.0
+      }
+    },
+    "proposed_cefm": {
+      "num_samples": 2,
+      "answer_accuracy": 0.0,
+      "cross_image_accuracy": 0.0,
+      "unanswerable_accuracy": null,
+      "supporting_image_precision": 0.5714,
+      "supporting_image_recall": 1.0,
+      "supporting_image_f1": 0.7273,
+      "object_assoc_precision": 1.0,
+      "object_assoc_recall": 1.0,
+      "object_assoc_f1": 1.0,
+      "mean_latency_sec": 0.6023,
+      "max_peak_memory_mb": 0.0,
+      "distractor_curve": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0
+      },
+      "image_count_latency_curve": {
+        "2": 0.4329,
+        "3": 0.0494,
+        "4": 0.0403,
+        "6": 0.045
+      },
+      "image_count_accuracy_curve": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "6": 0.0
+      }
+    }
+  }
+}

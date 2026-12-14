@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "name": "synthetic_smoke_test",
+    "warning": "SYNTHETIC SMOKE-TEST DATA ONLY. Not real training or benchmark data.",
+    "license": "MIT",
+    "num_samples": 24
+  },
+  "samples": [
+    {
+      "sample_id": "syn_0004",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0004_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0004_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0004_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A blue circle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching blue circle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0004",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0000",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0000_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0000_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0000_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A red triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching red triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0000",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0009",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0009_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0009_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0009_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0009_img3.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A blue triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching blue triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0009",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0017",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0017_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0017_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0017_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0017_img3.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A green triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching green triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0017",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0021",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0021_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0021_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0021_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0021_img3.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A orange triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching orange triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0021",
+      "is_synthetic": true
+    }
+  ]
+}

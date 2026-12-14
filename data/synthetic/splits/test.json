@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "name": "synthetic_smoke_test",
+    "warning": "SYNTHETIC SMOKE-TEST DATA ONLY. Not real training or benchmark data.",
+    "license": "MIT",
+    "num_samples": 24
+  },
+  "samples": [
+    {
+      "sample_id": "syn_0001",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0001_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0001_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0001_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0001_img3.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A orange circle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching orange circle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0001",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0016",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0016_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0016_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0016_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A green triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching green triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0016",
+      "is_synthetic": true
+    }
+  ]
+}

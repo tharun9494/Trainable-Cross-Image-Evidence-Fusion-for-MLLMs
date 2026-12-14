@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "name": "synthetic_smoke_test",
+    "warning": "SYNTHETIC SMOKE-TEST DATA ONLY. Not real training or benchmark data.",
+    "license": "MIT",
+    "num_samples": 24
+  },
+  "samples": [
+    {
+      "sample_id": "syn_0010",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0010_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0010_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0010_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A blue circle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching blue circle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0010",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0008",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0008_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0008_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0008_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A orange square appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching orange square"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0008",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0013",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0013_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0013_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0013_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0013_img3.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A orange triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching orange triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0013",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0002",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0002_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0002_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0002_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A orange triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching orange triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0002",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0014",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0014_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0014_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0014_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A orange circle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching orange circle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0014",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0020",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0020_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0020_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0020_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A green circle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching green circle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0020",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0005",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0005_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0005_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0005_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0005_img3.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A red square appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching red square"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0005",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0006",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0006_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0006_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0006_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A green triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching green triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0006",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0018",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0018_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0018_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0018_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A blue triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching blue triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0018",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0022",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0022_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0022_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0022_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A orange triangle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching orange triangle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0022",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0012",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0012_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0012_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0012_img2.png"
+      ],
+      "question": "Which colored shape appears in multiple images, and what is its color?",
+      "answer": "A green circle appears across the supporting images.",
+      "supporting_indices": [
+        0,
+        1
+      ],
+      "answerable": true,
+      "object_associations": [
+        {
+          "image_a": 0,
+          "image_b": 1,
+          "label": 1,
+          "description": "matching green circle"
+        },
+        {
+          "image_a": 0,
+          "image_b": 2,
+          "label": 0,
+          "description": "non-matching distractor"
+        }
+      ],
+      "task_type": "cross_image_matching",
+      "source_group": "scene_0012",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0003",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0003_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0003_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0003_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0003_img3.png"
+      ],
+      "question": "How many orange triangles appear across these images?",
+      "answer": "Insufficient visual evidence across the provided images to answer this question.",
+      "supporting_indices": [],
+      "answerable": false,
+      "object_associations": [],
+      "task_type": "unanswerable_check",
+      "source_group": "scene_0003",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0007",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0007_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0007_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0007_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0007_img3.png"
+      ],
+      "question": "How many blue circles appear across these images?",
+      "answer": "Insufficient visual evidence across the provided images to answer this question.",
+      "supporting_indices": [],
+      "answerable": false,
+      "object_associations": [],
+      "task_type": "unanswerable_check",
+      "source_group": "scene_0007",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0011",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0011_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0011_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0011_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0011_img3.png"
+      ],
+      "question": "How many orange circles appear across these images?",
+      "answer": "Insufficient visual evidence across the provided images to answer this question.",
+      "supporting_indices": [],
+      "answerable": false,
+      "object_associations": [],
+      "task_type": "unanswerable_check",
+      "source_group": "scene_0011",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0015",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0015_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0015_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0015_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0015_img3.png"
+      ],
+      "question": "How many red triangles appear across these images?",
+      "answer": "Insufficient visual evidence across the provided images to answer this question.",
+      "supporting_indices": [],
+      "answerable": false,
+      "object_associations": [],
+      "task_type": "unanswerable_check",
+      "source_group": "scene_0015",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0019",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0019_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0019_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0019_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0019_img3.png"
+      ],
+      "question": "How many green triangles appear across these images?",
+      "answer": "Insufficient visual evidence across the provided images to answer this question.",
+      "supporting_indices": [],
+      "answerable": false,
+      "object_associations": [],
+      "task_type": "unanswerable_check",
+      "source_group": "scene_0019",
+      "is_synthetic": true
+    },
+    {
+      "sample_id": "syn_0023",
+      "image_paths": [
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0023_img0.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0023_img1.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0023_img2.png",
+        "/Users/ontimittatharun/Documents/Assentment/data/synthetic/images/syn_0023_img3.png"
+      ],
+      "question": "How many orange triangles appear across these images?",
+      "answer": "Insufficient visual evidence across the provided images to answer this question.",
+      "supporting_indices": [],
+      "answerable": false,
+      "object_associations": [],
+      "task_type": "unanswerable_check",
+      "source_group": "scene_0023",
+      "is_synthetic": true
+    }
+  ]
+}

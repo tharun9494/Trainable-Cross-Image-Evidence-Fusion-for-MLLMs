@@ -1,0 +1,25 @@
+{
+  "parameter_stats": {
+    "total_params": 2975747,
+    "trainable_params": 2183171,
+    "frozen_params": 792576
+  },
+  "best_val_loss": 7.254375839233399,
+  "best_checkpoint": "outputs/cefm_run/best_cefm.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.82139,
+      "val_loss": 7.44586,
+      "epoch_time_sec": 24.006,
+      "peak_memory_mb": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 7.29145,
+      "val_loss": 7.25438,
+      "epoch_time_sec": 1.362,
+      "peak_memory_mb": 0.0
+    }
+  ]
+}
