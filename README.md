@@ -65,13 +65,24 @@ Rather than monkey-patching internal ViT/merger submodules (whose attribute path
 
 ---
 
-## Setup
+## Setup & Package Installation
 
+1. **Create and activate a virtual environment** (Python 3.10–3.13 supported):
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+```
+*(On Windows PowerShell: `.venv\Scripts\Activate.ps1`)*
+
+2. **Install all required packages:**
+```bash
 pip install --upgrade pip
 pip install -r requirements.txt
+```
+
+3. *(Optional, Linux + CUDA GPU only)* If you want 4-bit QLoRA quantization:
+```bash
+pip install bitsandbytes>=0.45.0
 ```
 
 ---
@@ -105,40 +116,63 @@ Each dataset JSON file contains `metadata` and `samples`:
 
 ---
 
-## Example Commands
+## Step-by-Step: How to Run the Project
 
-### 1. Generate Synthetic Smoke-Test Data
+> Make sure your virtual environment is active (`source .venv/bin/activate`) before running any command below.
+
+### Option A: Local Smoke-Test Mode (Apple M1 8 GB / CPU)
+Use `--use-mock` to verify the full pipeline locally without downloading multi-GB model weights:
+
+1. **Generate synthetic smoke-test data & splits:**
 ```bash
 python3 -m src.data.make_synthetic --output-dir data/synthetic --num-samples 24
 ```
+Creates `data/synthetic/images/`, `data/synthetic/dataset.json`, and `data/synthetic/splits/{train,val,test}.json`.
 
-### 2. Run Unit Tests
+2. **Run unit tests:**
 ```bash
 pytest -v
 ```
 
-### 3. Train CEFM
-- **Local smoke test (mock backbone):**
+3. **Train CEFM (mock backbone):**
 ```bash
 python3 -m src.train --config configs/default.yaml --use-mock --epochs 2
 ```
-- **Real GPU run (`Qwen/Qwen2.5-VL-3B-Instruct`):**
+Saves `outputs/cefm_run/best_cefm.pt`, `outputs/cefm_run/train_log.json`, and `outputs/cefm_run/training_curves.png`.
+
+4. **Evaluate Baseline vs. LoRA Baseline vs. Proposed CEFM (mock backbone):**
+```bash
+python3 -m src.evaluate --config configs/default.yaml --checkpoint outputs/cefm_run/best_cefm.pt --use-mock --include-lora-baseline
+```
+Saves `outputs/eval/metrics_summary.json`, `outputs/eval/per_example_results.csv`, and plots:
+- `outputs/eval/model_comparison.png`
+- `outputs/eval/distractor_robustness.png`
+- `outputs/eval/latency_vs_images.png`
+- `outputs/eval/accuracy_vs_images.png`
+- `outputs/eval/cross_image_viz_0.png`, `outputs/eval/cross_image_viz_1.png`
+
+5. **Launch the Gradio Demo:**
+```bash
+python3 app.py --config configs/default.yaml --checkpoint outputs/cefm_run/best_cefm.pt --use-mock
+```
+Open **`http://127.0.0.1:7860`** in your browser, upload 2 or more images (e.g., from `data/synthetic/images/`), enter a question, and click **Run Inference**. Press `Ctrl + C` in the terminal to stop the server.
+
+---
+
+### Option B: Real Model Mode (`Qwen/Qwen2.5-VL-3B-Instruct` on 16–24 GB+ CUDA GPU)
+1. Prepare your real multi-image dataset in the JSON format above and update `data.dataset_path` and `data.splits_dir` in `configs/default.yaml`.
+2. **Train CEFM** (add `--use-lora` to jointly train LoRA adapters on the backbone):
 ```bash
 python3 -m src.train --config configs/default.yaml --epochs 3
 ```
-Add `--use-lora` to jointly train LoRA adapters on the backbone.
-
-### 4. Evaluate Baseline vs. Proposed CEFM
+3. **Evaluate Baseline vs. LoRA Baseline vs. Proposed CEFM:**
 ```bash
 python3 -m src.evaluate --config configs/default.yaml --checkpoint outputs/cefm_run/best_cefm.pt --include-lora-baseline
 ```
-Outputs are saved to `outputs/eval/` (`metrics_summary.json`, `per_example_results.csv`, and Matplotlib `.png` plots).
-
-### 5. Launch Gradio Demo
+4. **Launch the Gradio Demo:**
 ```bash
 python3 app.py --config configs/default.yaml --checkpoint outputs/cefm_run/best_cefm.pt
 ```
-(Add `--use-mock` for local UI testing without GPU weights.)
 
 ---
 
